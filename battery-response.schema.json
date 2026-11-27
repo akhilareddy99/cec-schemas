@@ -1,0 +1,1 @@
+{"$schema": "http://json-schema.org/draft-04/schema#", "title": "CEC Sample Battery Info Response", "type": "object", "required": ["batteryId", "name", "status", "capacityKwh"], "properties": {"batteryId": {"type": "string", "minLength": 1}, "name": {"type": "string", "minLength": 1}, "status": {"type": "string", "minLength": 1}, "capacityKwh": {"type": "number"}}}
